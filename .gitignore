@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# 検証用 sandbox 出力
+sandbox/*.png
+sandbox/*.json
+!sandbox/.gitkeep
+
+# エディタ
+.vscode/
+.idea/
+
+# OS
+Thumbs.db

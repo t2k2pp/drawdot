@@ -1,0 +1,19 @@
+{
+  "name": "drawdot-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "mcp": "node dist/mcp-server.js",
+    "test": "vitest run",
+    "verify": "npm run build && node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
